@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bflq3hop20ax8"]
+
+[ext_resource type="Script" uid="uid://buo8yaec0niy2" path="res://bubble.gd" id="1_n2mqj"]
+
+[node name="Bubble" type="Node2D" unique_id=1302071742]
+script = ExtResource("1_n2mqj")
