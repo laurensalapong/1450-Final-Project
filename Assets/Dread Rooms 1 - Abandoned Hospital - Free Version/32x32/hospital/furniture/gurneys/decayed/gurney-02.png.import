@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dpj2dvwlv7aag"
-path="res://.godot/imported/gurney-02.png-e7615f5ecd0efd85718042c124adf6ce.ctex"
+path="res://.godot/imported/gurney-02.png-51012d889d5cd0a606df355a2d0ff9ea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/hospital/furniture/gurneys/decayed/gurney-02.png"
-dest_files=["res://.godot/imported/gurney-02.png-e7615f5ecd0efd85718042c124adf6ce.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/hospital/furniture/gurneys/decayed/gurney-02.png"
+dest_files=["res://.godot/imported/gurney-02.png-51012d889d5cd0a606df355a2d0ff9ea.ctex"]
 
 [params]
 

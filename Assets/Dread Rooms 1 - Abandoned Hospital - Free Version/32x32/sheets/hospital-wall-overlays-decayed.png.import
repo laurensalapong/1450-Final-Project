@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bb2du8gbvshjm"
-path="res://.godot/imported/hospital-wall-overlays-decayed.png-ab93e3fc6b90f86b1dd50e4db1fe0d80.ctex"
+path="res://.godot/imported/hospital-wall-overlays-decayed.png-8b4f893af70c9085394f0de22f5fb3f8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/sheets/hospital-wall-overlays-decayed.png"
-dest_files=["res://.godot/imported/hospital-wall-overlays-decayed.png-ab93e3fc6b90f86b1dd50e4db1fe0d80.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/sheets/hospital-wall-overlays-decayed.png"
+dest_files=["res://.godot/imported/hospital-wall-overlays-decayed.png-8b4f893af70c9085394f0de22f5fb3f8.ctex"]
 
 [params]
 

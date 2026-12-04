@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b0qkxxbweqdwv"
-path="res://.godot/imported/hospital-furniture-iv-stands-horror.png-ae216be82b92cadcd4232a4c080ba828.ctex"
+path="res://.godot/imported/hospital-furniture-iv-stands-horror.png-84549a4a0d8dc0085aed8cbeb36008e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/sheets/hospital-furniture-iv-stands-horror.png"
-dest_files=["res://.godot/imported/hospital-furniture-iv-stands-horror.png-ae216be82b92cadcd4232a4c080ba828.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/sheets/hospital-furniture-iv-stands-horror.png"
+dest_files=["res://.godot/imported/hospital-furniture-iv-stands-horror.png-84549a4a0d8dc0085aed8cbeb36008e5.ctex"]
 
 [params]
 

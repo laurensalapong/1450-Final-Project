@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c4ptodrw5hu3m"
-path="res://.godot/imported/border-autotile.png-890dbfaebba073ea6a2642c84bbc2c3b.ctex"
+path="res://.godot/imported/border-autotile.png-6e0dff16801d62a913027a55d4a24326.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/sheets/border-autotile.png"
-dest_files=["res://.godot/imported/border-autotile.png-890dbfaebba073ea6a2642c84bbc2c3b.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/sheets/border-autotile.png"
+dest_files=["res://.godot/imported/border-autotile.png-6e0dff16801d62a913027a55d4a24326.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://co2kfhpxwh8jy"
-path="res://.godot/imported/room-builder-doormats.png-42f6abf2716137931eea55608cccac31.ctex"
+path="res://.godot/imported/room-builder-doormats.png-131f88219b6e81f2e358202ab1000ff9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/sheets/room-builder-doormats.png"
-dest_files=["res://.godot/imported/room-builder-doormats.png-42f6abf2716137931eea55608cccac31.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/sheets/room-builder-doormats.png"
+dest_files=["res://.godot/imported/room-builder-doormats.png-131f88219b6e81f2e358202ab1000ff9.ctex"]
 
 [params]
 

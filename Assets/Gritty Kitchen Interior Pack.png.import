@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cghgxga6fgi4v"
-path="res://.godot/imported/Gritty Kitchen Interior Pack.png-3ef5fedb9d8fbe80e8987a8730db121b.ctex"
+path="res://.godot/imported/Gritty Kitchen Interior Pack.png-4f30443fb802f91ddbc60078ab00d187.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Gritty Kitchen Interior Pack.png"
-dest_files=["res://.godot/imported/Gritty Kitchen Interior Pack.png-3ef5fedb9d8fbe80e8987a8730db121b.ctex"]
+source_file="res://Assets/Gritty Kitchen Interior Pack.png"
+dest_files=["res://.godot/imported/Gritty Kitchen Interior Pack.png-4f30443fb802f91ddbc60078ab00d187.ctex"]
 
 [params]
 

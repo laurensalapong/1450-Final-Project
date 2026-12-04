@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://57nhqux156iy"
-path="res://.godot/imported/room-builder-band-bone.png-c82474393bcd948bfb2e3f853bf6e50b.ctex"
+path="res://.godot/imported/room-builder-band-bone.png-2ec84be1d8329d7eeaeb2368b22905ac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/sheets/room-builder-band-bone.png"
-dest_files=["res://.godot/imported/room-builder-band-bone.png-c82474393bcd948bfb2e3f853bf6e50b.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/sheets/room-builder-band-bone.png"
+dest_files=["res://.godot/imported/room-builder-band-bone.png-2ec84be1d8329d7eeaeb2368b22905ac.ctex"]
 
 [params]
 

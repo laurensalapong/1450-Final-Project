@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c5tp36le6tcnv"
-path="res://.godot/imported/hospital-wall-props-wall-decor-clean.png-c5b1b3a513891a55a4476486779beb7b.ctex"
+path="res://.godot/imported/hospital-wall-props-wall-decor-clean.png-6f6471218d18dce11290429d52d10137.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/sheets/hospital-wall-props-wall-decor-clean.png"
-dest_files=["res://.godot/imported/hospital-wall-props-wall-decor-clean.png-c5b1b3a513891a55a4476486779beb7b.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/sheets/hospital-wall-props-wall-decor-clean.png"
+dest_files=["res://.godot/imported/hospital-wall-props-wall-decor-clean.png-6f6471218d18dce11290429d52d10137.ctex"]
 
 [params]
 

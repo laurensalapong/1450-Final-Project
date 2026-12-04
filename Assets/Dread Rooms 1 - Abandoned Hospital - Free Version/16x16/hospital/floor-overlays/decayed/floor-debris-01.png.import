@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bi4mt81n4wgro"
-path="res://.godot/imported/floor-debris-01.png-227b6650bd3a2029e383c0a29b6d087b.ctex"
+path="res://.godot/imported/floor-debris-01.png-625e9eb4b0f903d6280586fee45ddaf7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/hospital/floor-overlays/decayed/floor-debris-01.png"
-dest_files=["res://.godot/imported/floor-debris-01.png-227b6650bd3a2029e383c0a29b6d087b.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/hospital/floor-overlays/decayed/floor-debris-01.png"
+dest_files=["res://.godot/imported/floor-debris-01.png-625e9eb4b0f903d6280586fee45ddaf7.ctex"]
 
 [params]
 
