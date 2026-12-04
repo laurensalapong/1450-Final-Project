@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dv3h6kvgyy0yp"
-path="res://.godot/imported/Tileset_SpookyMansion_16x16_FREE.png-f25d2eb45b64ce8bc6e48571eb2b94d0.ctex"
+path="res://.godot/imported/Tileset_SpookyMansion_16x16_FREE.png-0f94621549290b9eb04b3a89238f12a3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/FREE_Spooky_Mansion/Tileset_SpookyMansion_16x16_FREE.png"
-dest_files=["res://.godot/imported/Tileset_SpookyMansion_16x16_FREE.png-f25d2eb45b64ce8bc6e48571eb2b94d0.ctex"]
+source_file="res://Assets/FREE_Spooky_Mansion/Tileset_SpookyMansion_16x16_FREE.png"
+dest_files=["res://.godot/imported/Tileset_SpookyMansion_16x16_FREE.png-0f94621549290b9eb04b3a89238f12a3.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkyxktn038ppw"
-path="res://.godot/imported/medicine-cabinet-01.png-05c9b222f3de4050a3f5869e470ccabb.ctex"
+path="res://.godot/imported/medicine-cabinet-01.png-724f4ea7cb4b8c22238d0d24d7be11d4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/hospital/furniture/medicine-cabinets/clean/medicine-cabinet-01.png"
-dest_files=["res://.godot/imported/medicine-cabinet-01.png-05c9b222f3de4050a3f5869e470ccabb.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/hospital/furniture/medicine-cabinets/clean/medicine-cabinet-01.png"
+dest_files=["res://.godot/imported/medicine-cabinet-01.png-724f4ea7cb4b8c22238d0d24d7be11d4.ctex"]
 
 [params]
 

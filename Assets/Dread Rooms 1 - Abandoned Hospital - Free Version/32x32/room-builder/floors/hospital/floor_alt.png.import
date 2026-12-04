@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dxi7dheolyf3s"
-path="res://.godot/imported/floor_alt.png-3b147e1344f1ecc75c1017d70e25c06d.ctex"
+path="res://.godot/imported/floor_alt.png-a37e8426b2ad4132a7e160768a3cf3a6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/room-builder/floors/hospital/floor_alt.png"
-dest_files=["res://.godot/imported/floor_alt.png-3b147e1344f1ecc75c1017d70e25c06d.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/room-builder/floors/hospital/floor_alt.png"
+dest_files=["res://.godot/imported/floor_alt.png-a37e8426b2ad4132a7e160768a3cf3a6.ctex"]
 
 [params]
 

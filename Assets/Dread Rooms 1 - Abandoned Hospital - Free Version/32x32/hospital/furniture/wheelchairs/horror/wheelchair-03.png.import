@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dlxs2uhmvetyy"
-path="res://.godot/imported/wheelchair-03.png-b51d7dfe5d830d94a9002760848b4759.ctex"
+path="res://.godot/imported/wheelchair-03.png-d67402315dcba0c59cf813b05143a6e1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/hospital/furniture/wheelchairs/horror/wheelchair-03.png"
-dest_files=["res://.godot/imported/wheelchair-03.png-b51d7dfe5d830d94a9002760848b4759.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/hospital/furniture/wheelchairs/horror/wheelchair-03.png"
+dest_files=["res://.godot/imported/wheelchair-03.png-d67402315dcba0c59cf813b05143a6e1.ctex"]
 
 [params]
 

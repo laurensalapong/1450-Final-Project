@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1ts3icscvp4d"
-path="res://.godot/imported/hospital-furniture-bedside-tables-clean.png-0362aad450d36eb93c44bb5a5308f4e6.ctex"
+path="res://.godot/imported/hospital-furniture-bedside-tables-clean.png-0be47c596dd9a8f1a03ef350ba3b1cf2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/sheets/hospital-furniture-bedside-tables-clean.png"
-dest_files=["res://.godot/imported/hospital-furniture-bedside-tables-clean.png-0362aad450d36eb93c44bb5a5308f4e6.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/sheets/hospital-furniture-bedside-tables-clean.png"
+dest_files=["res://.godot/imported/hospital-furniture-bedside-tables-clean.png-0be47c596dd9a8f1a03ef350ba3b1cf2.ctex"]
 
 [params]
 

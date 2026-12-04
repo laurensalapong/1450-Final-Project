@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cye8sxellm1of"
-path="res://.godot/imported/larchrow_interior_16x16.png-f3c8df2026e8b4856ec44d888f7b84a6.ctex"
+path="res://.godot/imported/larchrow_interior_16x16.png-c5349a05f996dd8ccc7f8b5bbb8a6bf1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/larchrow_interior/larchrow_interior_16x16.png"
-dest_files=["res://.godot/imported/larchrow_interior_16x16.png-f3c8df2026e8b4856ec44d888f7b84a6.ctex"]
+source_file="res://Assets/larchrow_interior/larchrow_interior_16x16.png"
+dest_files=["res://.godot/imported/larchrow_interior_16x16.png-c5349a05f996dd8ccc7f8b5bbb8a6bf1.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b0gpybil7pgts"
-path="res://.godot/imported/hospital-set-pieces-bones.png-869528692ca57b3d84280984dd291905.ctex"
+path="res://.godot/imported/hospital-set-pieces-bones.png-9a77c53399a7feb2d73794fb540bf201.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/sheets/hospital-set-pieces-bones.png"
-dest_files=["res://.godot/imported/hospital-set-pieces-bones.png-869528692ca57b3d84280984dd291905.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/16x16/sheets/hospital-set-pieces-bones.png"
+dest_files=["res://.godot/imported/hospital-set-pieces-bones.png-9a77c53399a7feb2d73794fb540bf201.ctex"]
 
 [params]
 

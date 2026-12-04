@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dlty04l24mi1l"
-path="res://.godot/imported/chair-01.png-dd65522ce5e3177fe8148c074fa75109.ctex"
+path="res://.godot/imported/chair-01.png-0fb607fb7109819cb561b33201eb560e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/hospital/furniture/chairs/clean/chair-01.png"
-dest_files=["res://.godot/imported/chair-01.png-dd65522ce5e3177fe8148c074fa75109.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/hospital/furniture/chairs/clean/chair-01.png"
+dest_files=["res://.godot/imported/chair-01.png-0fb607fb7109819cb561b33201eb560e.ctex"]
 
 [params]
 

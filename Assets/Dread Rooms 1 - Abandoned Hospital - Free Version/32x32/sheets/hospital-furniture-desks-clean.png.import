@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dqanlrv2fvs4h"
-path="res://.godot/imported/hospital-furniture-desks-clean.png-ded1998d86fcd4a37b897e21c6755a58.ctex"
+path="res://.godot/imported/hospital-furniture-desks-clean.png-795f3900fa3b9acb75cfca9702825c66.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/sheets/hospital-furniture-desks-clean.png"
-dest_files=["res://.godot/imported/hospital-furniture-desks-clean.png-ded1998d86fcd4a37b897e21c6755a58.ctex"]
+source_file="res://Assets/Dread Rooms 1 - Abandoned Hospital - Free Version/32x32/sheets/hospital-furniture-desks-clean.png"
+dest_files=["res://.godot/imported/hospital-furniture-desks-clean.png-795f3900fa3b9acb75cfca9702825c66.ctex"]
 
 [params]
 
