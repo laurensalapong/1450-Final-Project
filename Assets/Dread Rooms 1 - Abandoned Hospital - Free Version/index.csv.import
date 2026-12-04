@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c2bny6h7hwwyn"
+
+[deps]
+
+files=["res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.category.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.set.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.state.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.width.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.height.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.tiles.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.placement.translation"]
+
+source_file="res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.csv"
+dest_files=["res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.category.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.set.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.state.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.width.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.height.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.tiles.translation", "res://assets/Dread Rooms 1 - Abandoned Hospital - Free Version/index.placement.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
