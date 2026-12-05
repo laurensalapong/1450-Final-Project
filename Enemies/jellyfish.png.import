@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dy42fvhujtj1k"
-path="res://.godot/imported/Screenshot 2026-11-20 at 12.20.26 PM.png-c6fc2d95c3d196bb09db1079fe7101c3.ctex"
+uid="uid://d0fpuqdxvm2qh"
+path="res://.godot/imported/jellyfish.png-9572a25c4aa5f0bb17841ea4f90e68f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Screenshot 2026-11-20 at 12.20.26 PM.png"
-dest_files=["res://.godot/imported/Screenshot 2026-11-20 at 12.20.26 PM.png-c6fc2d95c3d196bb09db1079fe7101c3.ctex"]
+source_file="res://Enemies/jellyfish.png"
+dest_files=["res://.godot/imported/jellyfish.png-9572a25c4aa5f0bb17841ea4f90e68f4.ctex"]
 
 [params]
 

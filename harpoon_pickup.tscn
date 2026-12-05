@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bhr4jma2jtd3v"]
+
+[ext_resource type="Script" uid="uid://c8a45kfyobuq6" path="res://harpoon_pickup.gd" id="1_cfbmw"]
+[ext_resource type="Texture2D" uid="uid://c732mnrm03yus" path="res://Assets/Items/image003.png" id="2_cfbmw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_li2lr"]
+size = Vector2(32, 32)
+
+[node name="PickupItem" type="Area2D" unique_id=1320499463]
+collision_mask = 2
+script = ExtResource("1_cfbmw")
+icon = ExtResource("2_cfbmw")
+held_texture = ExtResource("2_cfbmw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=608558606]
+texture = ExtResource("2_cfbmw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1554297633]
+shape = SubResource("RectangleShape2D_li2lr")

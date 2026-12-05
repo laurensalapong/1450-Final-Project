@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c4t0x3vjvg27r"]
+
+[ext_resource type="Script" uid="uid://dcbhrvhog745e" path="res://knife_pickup.gd" id="1_03mgq"]
+[ext_resource type="Texture2D" uid="uid://cifxmm5fotaot" path="res://Assets/Items/image006.png" id="2_sofjq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_li2lr"]
+size = Vector2(32, 32)
+
+[node name="PickupItem" type="Area2D" unique_id=1320499463]
+collision_mask = 2
+script = ExtResource("1_03mgq")
+icon = ExtResource("2_sofjq")
+held_texture = ExtResource("2_sofjq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=608558606]
+texture = ExtResource("2_sofjq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1554297633]
+shape = SubResource("RectangleShape2D_li2lr")

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c8gouc1hjgf0d"]
+
+[ext_resource type="Script" uid="uid://csolx0ebjtafg" path="res://pickup_item.gd" id="1_iedf3"]
+[ext_resource type="Texture2D" uid="uid://dtikrkedtlg4f" path="res://Assets/Items/image001.png" id="2_fl140"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_li2lr"]
+size = Vector2(32, 32)
+
+[node name="PickupItem" type="Area2D" unique_id=1320499463]
+collision_mask = 2
+script = ExtResource("1_iedf3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=608558606]
+texture = ExtResource("2_fl140")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1554297633]
+shape = SubResource("RectangleShape2D_li2lr")

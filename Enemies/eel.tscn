@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cndwjhreja6w5"]
+
+[ext_resource type="Script" uid="uid://b2ton4dy1rrj6" path="res://Enemies/enemy.gd" id="1_3x858"]
+[ext_resource type="Texture2D" uid="uid://d4csrych3x0ux" path="res://Enemies/eel.png" id="2_3x858"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_li2lr"]
+radius = 24.020824
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6uxwa"]
+radius = 28.01785
+
+[node name="Enemy" type="CharacterBody2D" unique_id=517666332]
+collision_layer = 4
+script = ExtResource("1_3x858")
+
+[node name="EnemySprite" type="Sprite2D" parent="." unique_id=717957735]
+position = Vector2(-0.5, 0.5)
+scale = Vector2(0.984375, 0.984375)
+texture = ExtResource("2_3x858")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1141624921]
+position = Vector2(-4, -5)
+shape = SubResource("CircleShape2D_li2lr")
+
+[node name="HitArea" type="Area2D" parent="." unique_id=455250840]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitArea" unique_id=142256203]
+position = Vector2(-5, -5)
+shape = SubResource("CircleShape2D_6uxwa")

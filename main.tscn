@@ -1,15 +1,32 @@
 [gd_scene format=3 uid="uid://crrvom022pa6f"]
 
+[ext_resource type="PackedScene" uid="uid://ccy3sowepyt07" path="res://reef_wreck_level.tscn" id="1_4c57u"]
 [ext_resource type="Script" uid="uid://c6jjkvvndx4dx" path="res://player.gd" id="1_7mycd"]
+[ext_resource type="Script" uid="uid://mhh2l6nnetxc" path="res://node_2d.gd" id="1_d13ii"]
 [ext_resource type="Texture2D" uid="uid://r20onkbpfr3i" path="res://Assets/Characters/frame_0_delay-0.2s.png" id="1_lquwl"]
 [ext_resource type="Texture2D" uid="uid://ckh36g7cq1705" path="res://Assets/Characters/frame_1_delay-0.2s.png" id="2_7mycd"]
 [ext_resource type="Texture2D" uid="uid://baw15jf4wvll2" path="res://Assets/Characters/frame_2_delay-0.2s.png" id="3_272bh"]
 [ext_resource type="Texture2D" uid="uid://cohm2gjvrlnld" path="res://Assets/Characters/frame_3_delay-0.2s.png" id="4_5vw27"]
 [ext_resource type="Texture2D" uid="uid://bcmehq1fpyapp" path="res://Assets/Characters/frame_4_delay-0.2s.png" id="5_kek77"]
-[ext_resource type="PackedScene" uid="uid://bflq3hop20ax8" path="res://Bubble.tscn" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://bflq3hop20ax8" path="res://bubble.tscn" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://c8gouc1hjgf0d" path="res://pickup_item.tscn" id="9_4c57u"]
+[ext_resource type="PackedScene" uid="uid://bhr4jma2jtd3v" path="res://harpoon_pickup.tscn" id="10_efxa6"]
+[ext_resource type="Texture2D" uid="uid://4arpl461uhny" path="res://Assets/Items/image004.png" id="11_vivmo"]
+[ext_resource type="Texture2D" uid="uid://ds6mflsajkqpn" path="res://Assets/Items/image007.png" id="12_2cqfq"]
+[ext_resource type="PackedScene" uid="uid://cmkvcsn2x0y8a" path="res://health_pickup.tscn" id="12_yaehf"]
+[ext_resource type="Texture2D" uid="uid://cnpwu362tkfrl" path="res://Assets/Items/image005 (1).png" id="13_yaehf"]
+[ext_resource type="PackedScene" uid="uid://b2c5bei0ap13n" path="res://flashlight_pickup.tscn" id="14_cegan"]
+[ext_resource type="PackedScene" uid="uid://c4t0x3vjvg27r" path="res://knife_pickup.tscn" id="16_82xsv"]
+[ext_resource type="PackedScene" uid="uid://cxdasa2h1yfn0" path="res://food_pickup.tscn" id="18_cegan"]
+[ext_resource type="PackedScene" uid="uid://ceqocw2g4v8mn" path="res://Enemies/orca.tscn" id="20_82xsv"]
+[ext_resource type="PackedScene" uid="uid://cgq7naynw7fwv" path="res://Enemies/shark.tscn" id="21_getpj"]
+[ext_resource type="PackedScene" uid="uid://cndwjhreja6w5" path="res://Enemies/eel.tscn" id="22_d13ii"]
+[ext_resource type="PackedScene" uid="uid://4miljoshey8w" path="res://Enemies/crate_pickup.tscn" id="22_ryguw"]
+[ext_resource type="PackedScene" uid="uid://doub7x5pkgy5b" path="res://Enemies/jellyfish.tscn" id="23_1u8w0"]
+[ext_resource type="Script" uid="uid://qdrgtujqbrtm" path="res://exit_door.gd" id="24_1u8w0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7dm0k"]
-size = Vector2(24, 24)
+size = Vector2(20, 56)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6uxwa"]
 animations = [{
@@ -39,13 +56,96 @@ animations = [{
 "speed": 6.0
 }]
 
-[node name="Main" type="Node2D" unique_id=986808857]
+[sub_resource type="Gradient" id="Gradient_cegan"]
+offsets = PackedFloat32Array(0, 0.43396226)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
-[node name="Player" type="CharacterBody2D" parent="." unique_id=84198252]
-position = Vector2(300, 300)
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_li2lr"]
+gradient = SubResource("Gradient_cegan")
+width = 300
+height = 300
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1u8w0"]
+bg_color = Color(0.15925416, 0.36341506, 0.4847402, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d13ii"]
+bg_color = Color(0.6329532, 0.038331307, 0.19252807, 1)
+border_color = Color(0.258179, 0.07490016, 0.091492645, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_li2lr"]
+size = Vector2(11, 830.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kek77"]
+size = Vector2(12.5, 698.375)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4c57u"]
+size = Vector2(775, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_efxa6"]
+size = Vector2(81.5, 26.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dg77c"]
+size = Vector2(276.75, 63.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ycdy4"]
+size = Vector2(10.6875, 352.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w48qg"]
+size = Vector2(10.34375, 236.125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vivmo"]
+size = Vector2(11, 143.125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2cqfq"]
+size = Vector2(138, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yaehf"]
+size = Vector2(165, 9.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_074og"]
+size = Vector2(298.5, 8.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cegan"]
+size = Vector2(34.5, 11.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d13ii"]
+size = Vector2(11.25, 11.4375)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_82xsv"]
+size = Vector2(16.5, 378.5625)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_getpj"]
+size = Vector2(166.75, 29.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ryguw"]
+size = Vector2(12, 221.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6uxwa"]
+size = Vector2(13, 48)
+
+[node name="Main" type="Node2D" unique_id=986808857]
+script = ExtResource("1_d13ii")
+
+[node name="ReefWreckLevel" parent="." unique_id=2106480020 instance=ExtResource("1_4c57u")]
+
+[node name="ReefWreckLevel2" parent="." unique_id=1414953767 instance=ExtResource("1_4c57u")]
+
+[node name="ReefWreckLevel3" parent="." unique_id=1951706138 instance=ExtResource("1_4c57u")]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=84198252 groups=["player"]]
+position = Vector2(44, 432)
+collision_layer = 2
 script = ExtResource("1_7mycd")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1258294233]
+position = Vector2(-5, 3)
 shape = SubResource("RectangleShape2D_7dm0k")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=1245991490]
@@ -63,13 +163,27 @@ autostart = true
 
 [node name="FlashlightBeam" type="Polygon2D" parent="Player" unique_id=2136762935]
 
+[node name="HeldItem" type="Sprite2D" parent="Player" unique_id=436067685]
+position = Vector2(3, 3)
+scale = Vector2(0.7, 0.7)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1687794214]
+zoom = Vector2(2.5, 2.5)
+
+[node name="PlayerLight" type="PointLight2D" parent="Player" unique_id=1250254260]
+texture = SubResource("GradientTexture2D_li2lr")
+texture_scale = 0.68
+
 [node name="HUD" type="CanvasLayer" parent="." unique_id=2137100244]
+layer = 10
 
 [node name="OxygenBar" type="ProgressBar" parent="HUD" unique_id=745218535]
 offset_left = 20.0
-offset_top = 50.0
+offset_top = 60.0
 offset_right = 220.0
-offset_bottom = 77.0
+offset_bottom = 87.0
+pivot_offset = Vector2(1422, 500)
+theme_override_styles/background = SubResource("StyleBoxFlat_1u8w0")
 value = 100.0
 
 [node name="HealthBar" type="ProgressBar" parent="HUD" unique_id=33909891]
@@ -77,22 +191,24 @@ offset_left = 20.0
 offset_top = 20.0
 offset_right = 220.0
 offset_bottom = 47.0
+theme_override_styles/background = SubResource("StyleBoxFlat_d13ii")
 value = 100.0
 
 [node name="GameOverLabel" type="Label" parent="HUD" unique_id=2009974303]
-offset_left = 375.0
-offset_top = 250.0
-offset_right = 775.0
-offset_bottom = 350.0
+offset_left = 507.0
+offset_top = 335.0
+offset_right = 878.0
+offset_bottom = 433.0
+theme_override_font_sizes/font_size = 28
 text = "GAME OVER"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="InventoryPanel" type="Panel" parent="HUD" unique_id=1509001849]
-offset_left = 900.0
-offset_top = 15.0
-offset_right = 1132.0
-offset_bottom = 175.0
+offset_left = 1109.0
+offset_top = 3.0
+offset_right = 1341.0
+offset_bottom = 163.0
 
 [node name="GridContainer" type="GridContainer" parent="HUD/InventoryPanel" unique_id=130344216]
 layout_mode = 0
@@ -127,3 +243,232 @@ layout_mode = 2
 [node name="Slot6" type="Panel" parent="HUD/InventoryPanel/GridContainer" unique_id=979378380]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
+
+[node name="HealthLabel" type="Label" parent="HUD" unique_id=908465356]
+offset_left = 230.0
+offset_top = 23.0
+offset_right = 282.0
+offset_bottom = 46.0
+text = "Health"
+
+[node name="OxygenLabel" type="Label" parent="HUD" unique_id=717970086]
+offset_left = 230.0
+offset_top = 60.0
+offset_right = 289.0
+offset_bottom = 83.0
+text = "Oxygen"
+
+[node name="AmmoLabel" type="Label" parent="HUD" unique_id=672986440]
+offset_left = 30.0
+offset_top = 100.0
+offset_right = 130.0
+offset_bottom = 123.0
+text = "AMMO 10/10"
+
+[node name="CrateLabel" type="Label" parent="HUD" unique_id=764022428]
+offset_left = 30.0
+offset_top = 130.0
+offset_right = 121.0
+offset_bottom = 179.0
+text = "CRATES: 0/8
+"
+
+[node name="ReturnMessage" type="Label" parent="HUD" unique_id=129407863]
+offset_left = 376.0
+offset_top = 358.0
+offset_right = 976.0
+offset_bottom = 408.0
+theme_override_font_sizes/font_size = 30
+text = "ALL CRATES COLLECTED, RETURN TO START!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LevelCompleteLabel" type="Label" parent="HUD" unique_id=296793013]
+process_mode = 2
+offset_left = 569.0
+offset_top = 382.0
+offset_right = 875.0
+offset_bottom = 428.0
+theme_override_font_sizes/font_size = 33
+text = "LEVEL COMPLETED!"
+
+[node name="PickupItem" parent="." unique_id=1320499463 instance=ExtResource("9_4c57u")]
+position = Vector2(239, 795)
+
+[node name="PurpleWalls" type="StaticBody2D" parent="." unique_id=81874777]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PurpleWalls" unique_id=1582557896]
+position = Vector2(7, 417.375)
+shape = SubResource("RectangleShape2D_li2lr")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="PurpleWalls" unique_id=1196518448]
+position = Vector2(1079, 338.625)
+shape = SubResource("RectangleShape2D_kek77")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="PurpleWalls" unique_id=322110778]
+position = Vector2(390.5, 821.5)
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="PurpleWalls" unique_id=1012683122]
+position = Vector2(53.25, 608.75)
+shape = SubResource("RectangleShape2D_efxa6")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="PurpleWalls" unique_id=366367032]
+position = Vector2(640.625, 274.375)
+shape = SubResource("RectangleShape2D_dg77c")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="PurpleWalls" unique_id=778680006]
+position = Vector2(505.3125, 427.875)
+shape = SubResource("RectangleShape2D_ycdy4")
+
+[node name="CollisionShape2D14" type="CollisionShape2D" parent="PurpleWalls" unique_id=698054667]
+position = Vector2(520.1719, 123.0625)
+shape = SubResource("RectangleShape2D_w48qg")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="PurpleWalls" unique_id=80313830]
+position = Vector2(775.5, 314.4375)
+shape = SubResource("RectangleShape2D_vivmo")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="PurpleWalls" unique_id=1790397049]
+position = Vector2(693, 502.5)
+shape = SubResource("RectangleShape2D_2cqfq")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="PurpleWalls" unique_id=1495721742]
+position = Vector2(678.5, 596.25)
+shape = SubResource("RectangleShape2D_yaehf")
+
+[node name="CollisionShape2D15" type="CollisionShape2D" parent="PurpleWalls" unique_id=645246777]
+position = Vector2(927.75, 682.625)
+shape = SubResource("RectangleShape2D_074og")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="PurpleWalls" unique_id=913704098]
+position = Vector2(526.75, 599.125)
+shape = SubResource("RectangleShape2D_cegan")
+
+[node name="CollisionShape2D16" type="CollisionShape2D" parent="PurpleWalls" unique_id=720599425]
+position = Vector2(632, 586.71875)
+shape = SubResource("RectangleShape2D_d13ii")
+
+[node name="CollisionShape2D17" type="CollisionShape2D" parent="PurpleWalls" unique_id=720807330]
+position = Vector2(632, 511)
+shape = SubResource("RectangleShape2D_d13ii")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="PurpleWalls" unique_id=654928414]
+position = Vector2(773.75, 633.71875)
+shape = SubResource("RectangleShape2D_82xsv")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="PurpleWalls" unique_id=598842691]
+position = Vector2(227.625, 610.375)
+shape = SubResource("RectangleShape2D_getpj")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="PurpleWalls" unique_id=61442552]
+position = Vector2(312, 704.375)
+shape = SubResource("RectangleShape2D_ryguw")
+
+[node name="PickupItem2" parent="." unique_id=1863591271 instance=ExtResource("10_efxa6")]
+position = Vector2(162, 570)
+
+[node name="PickupItem3" parent="." unique_id=677803336 instance=ExtResource("12_yaehf")]
+position = Vector2(475, 158)
+icon = ExtResource("11_vivmo")
+
+[node name="PickupItem4" parent="." unique_id=166329559 instance=ExtResource("12_yaehf")]
+position = Vector2(665, 169)
+icon = ExtResource("11_vivmo")
+
+[node name="PickupItem5" parent="." unique_id=539577374 instance=ExtResource("12_yaehf")]
+position = Vector2(1041, 108)
+icon = ExtResource("11_vivmo")
+
+[node name="PickupItem6" parent="." unique_id=1863507171 instance=ExtResource("14_cegan")]
+position = Vector2(443, 341)
+icon = ExtResource("13_yaehf")
+
+[node name="PickupItem7" parent="." unique_id=753239093 instance=ExtResource("16_82xsv")]
+position = Vector2(734, 571)
+
+[node name="PickupItem8" parent="." unique_id=924139506 instance=ExtResource("18_cegan")]
+position = Vector2(726, 369)
+heal_amount = 10.0
+icon = ExtResource("12_2cqfq")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=568771746]
+color = Color(0.26031345, 0.26059115, 0.38944, 1)
+
+[node name="Enemy" parent="." unique_id=517666332 instance=ExtResource("20_82xsv")]
+position = Vector2(465, 752)
+damage = 15.0
+
+[node name="Enemy2" parent="." unique_id=755675796 instance=ExtResource("21_getpj")]
+position = Vector2(894, 291)
+damage = 15.0
+
+[node name="Enemy3" parent="." unique_id=1528322082 instance=ExtResource("22_d13ii")]
+position = Vector2(584, 689)
+damage = 5.0
+
+[node name="Enemy5" parent="." unique_id=234568029 instance=ExtResource("20_82xsv")]
+position = Vector2(1033, 639)
+damage = 15.0
+
+[node name="Enemy6" parent="." unique_id=1968530141 instance=ExtResource("23_1u8w0")]
+position = Vector2(929, 540)
+damage = 10.0
+
+[node name="Enemy7" parent="." unique_id=979203791 instance=ExtResource("22_d13ii")]
+position = Vector2(335, 537)
+damage = 5.0
+
+[node name="Enemy8" parent="." unique_id=692006506 instance=ExtResource("22_d13ii")]
+position = Vector2(277, 369)
+damage = 5.0
+
+[node name="CratePickup" parent="." unique_id=1411431691 instance=ExtResource("22_ryguw")]
+position = Vector2(38, 328)
+collision_mask = 2
+
+[node name="CratePickup2" parent="." unique_id=1612171756 instance=ExtResource("22_ryguw")]
+position = Vector2(670, 779)
+collision_layer = 1
+collision_mask = 2
+
+[node name="CratePickup3" parent="." unique_id=27915390 instance=ExtResource("22_ryguw")]
+position = Vector2(44, 748)
+collision_layer = 1
+collision_mask = 2
+
+[node name="CratePickup4" parent="." unique_id=478279780 instance=ExtResource("22_ryguw")]
+position = Vector2(804, 435)
+collision_layer = 1
+collision_mask = 2
+
+[node name="CratePickup5" parent="." unique_id=1162977560 instance=ExtResource("22_ryguw")]
+position = Vector2(552, 91)
+collision_layer = 1
+collision_mask = 2
+
+[node name="CratePickup6" parent="." unique_id=2018284932 instance=ExtResource("22_ryguw")]
+position = Vector2(1040, 251)
+collision_layer = 1
+collision_mask = 2
+
+[node name="CratePickup7" parent="." unique_id=232162574 instance=ExtResource("22_ryguw")]
+position = Vector2(948, 643)
+collision_layer = 1
+collision_mask = 2
+
+[node name="CratePickup8" parent="." unique_id=324842233 instance=ExtResource("22_ryguw")]
+position = Vector2(271, 102)
+collision_layer = 1
+collision_mask = 2
+
+[node name="ExitDoor" type="Area2D" parent="." unique_id=1828819869]
+collision_mask = 2
+script = ExtResource("24_1u8w0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitDoor" unique_id=542266368]
+position = Vector2(9, 434)
+shape = SubResource("RectangleShape2D_6uxwa")
+
+[node name="Enemy9" parent="." unique_id=239574037 instance=ExtResource("21_getpj")]
+position = Vector2(665, 117)

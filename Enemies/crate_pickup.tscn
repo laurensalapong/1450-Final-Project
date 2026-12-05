@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://4miljoshey8w"]
+
+[ext_resource type="Texture2D" uid="uid://cghgxga6fgi4v" path="res://Assets/Gritty Kitchen Interior Pack.png" id="1_7hn8v"]
+[ext_resource type="Script" uid="uid://q7x0q2qafgr" path="res://Enemies/crate_pickup.gd" id="1_uttlp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_li2lr"]
+size = Vector2(28, 27)
+
+[node name="CratePickup" type="Area2D" unique_id=1411431691]
+collision_layer = 2
+script = ExtResource("1_uttlp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=712351569]
+texture = ExtResource("1_7hn8v")
+region_enabled = true
+region_rect = Rect2(56.350006, 262.79, 32.149994, 32.429993)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=422170195]
+position = Vector2(-1, 0.5)
+shape = SubResource("RectangleShape2D_li2lr")
