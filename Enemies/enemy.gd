@@ -5,6 +5,13 @@ extends CharacterBody2D
 @export var chase_speed: float = 45.0
 @export var detect_range: float = 80.0
 @export var lose_range: float = 150.0
+# added new shark behavior + animal behavior
+@export var chase_on_sight: bool = false
+@export var personal_radius_range: float = 35.0
+
+# All animals become aggressive when attacked
+var provoked: bool = false
+
 @export var damage: float = 20.0
 
 # Enemy health
@@ -104,10 +111,18 @@ func _physics_process(delta):
 
 	if player.is_dead:
 		chasing = false
-	elif not chasing and dist < detect_range:
+	elif provoked:
 		chasing = true
-	elif chasing and dist > lose_range:
-		chasing = false
+	elif chase_on_sight:
+		if not chasing and dist < detect_range:
+			chasing = true
+		elif chasing and dist > lose_range:
+			chasing = false
+	else:
+		if not chasing and dist < personal_radius_range:
+			chasing = true
+		elif chasing and dist > lose_range:
+			chasing = false
 
 	var desired_velocity = Vector2.ZERO
 
@@ -171,7 +186,9 @@ func _physics_process(delta):
 func take_damage(amount: float, knockback_direction: Vector2):
 	if health <= 0:
 		return
-
+		# animals become aggresive after attacked
+	provoked = true
+	chasing = true
 	health -= amount
 	health = max(health, 0)
 

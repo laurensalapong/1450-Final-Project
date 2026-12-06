@@ -10,6 +10,7 @@ collision_mask = 2
 script = ExtResource("1_awyve")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=608558606]
+scale = Vector2(0.75, 0.75)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1554297633]
 shape = SubResource("RectangleShape2D_li2lr")

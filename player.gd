@@ -126,11 +126,8 @@ func _physics_process(delta: float) -> void:
 
 	velocity = direction * SPEED
 
-	# Face left or right
-	if direction.x < 0:
-		animated_sprite.flip_h = true
-	elif direction.x > 0:
-		animated_sprite.flip_h = false
+	# Face toward mouse
+	animated_sprite.flip_h = get_global_mouse_position().x < global_position.x
 
 	# Held weapon position
 	if animated_sprite.flip_h:
@@ -192,11 +189,12 @@ func _process(delta: float) -> void:
 		animated_sprite.visible = true
 
 
-# Input
+# Updated Input that regristrers keyboard
 func _unhandled_input(event: InputEvent) -> void:
 	if is_dead:
 		return
 
+	# Keyboard controls
 	if event is InputEventKey and event.pressed and not event.echo:
 
 		# Test damage
@@ -211,12 +209,12 @@ func _unhandled_input(event: InputEvent) -> void:
 		elif event.keycode == KEY_2:
 			switch_weapon("Harpoon")
 
-		# Attack with equipped weapon
-		elif event.keycode == KEY_E:
-			if current_weapon == "Knife":
-				knife_attack()
-			elif current_weapon == "Harpoon":
-				fire_harpoon()
+	# Mouse controls - outside the keyboard condition
+	if event.is_action_pressed("shoot"):
+		if current_weapon == "Knife":
+			knife_attack()
+		elif current_weapon == "Harpoon":
+			fire_harpoon()
 
 
 # Weapon switching
@@ -306,11 +304,10 @@ func fire_harpoon():
 	harpoon_ammo -= 1
 	update_ammo_display()
 
-	# Determine facing direction
-	var direction = Vector2.RIGHT
-
-	if animated_sprite.flip_h:
-		direction = Vector2.LEFT
+	# Updated shooting mechanics
+	var direction: Vector2 = (
+		get_global_mouse_position() - global_position
+	).normalized()
 
 	# Create projectile
 	var projectile = HARPOON_PROJECTILE.instantiate()
@@ -321,7 +318,8 @@ func fire_harpoon():
 	projectile.damage = harpoon_damage
 	projectile.global_position = global_position + direction * 25
 
-
+	# rotates the harpoon based of direction its traveling
+	projectile.rotation = direction.angle()
 # Update ammo display
 func update_ammo_display():
 	ammo_label.text = "AMMO %d/%d" % [
