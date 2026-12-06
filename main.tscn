@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://baw15jf4wvll2" path="res://Assets/Characters/frame_2_delay-0.2s.png" id="3_272bh"]
 [ext_resource type="Texture2D" uid="uid://cohm2gjvrlnld" path="res://Assets/Characters/frame_3_delay-0.2s.png" id="4_5vw27"]
 [ext_resource type="Texture2D" uid="uid://bcmehq1fpyapp" path="res://Assets/Characters/frame_4_delay-0.2s.png" id="5_kek77"]
-[ext_resource type="PackedScene" uid="uid://bflq3hop20ax8" path="res://bubble.tscn" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://bflq3hop20ax8" path="res://Bubble.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://c8gouc1hjgf0d" path="res://pickup_item.tscn" id="9_4c57u"]
 [ext_resource type="PackedScene" uid="uid://bhr4jma2jtd3v" path="res://harpoon_pickup.tscn" id="10_efxa6"]
 [ext_resource type="Texture2D" uid="uid://4arpl461uhny" path="res://Assets/Items/image004.png" id="11_vivmo"]
@@ -86,46 +86,55 @@ size = Vector2(11, 830.75)
 size = Vector2(12.5, 698.375)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4c57u"]
-size = Vector2(775, 15)
+size = Vector2(775, 13)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_efxa6"]
-size = Vector2(81.5, 26.5)
+size = Vector2(80.5, 26.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dg77c"]
-size = Vector2(276.75, 63.25)
+size = Vector2(272.75, 60.25)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ycdy4"]
-size = Vector2(10.6875, 352.25)
+size = Vector2(8.65625, 352.25)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w48qg"]
 size = Vector2(10.34375, 236.125)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vivmo"]
-size = Vector2(11, 143.125)
+size = Vector2(11, 131.125)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2cqfq"]
-size = Vector2(138, 11)
+size = Vector2(134, 11)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yaehf"]
-size = Vector2(165, 9.5)
+size = Vector2(165, 7)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_074og"]
-size = Vector2(298.5, 8.75)
+size = Vector2(298.5, 12)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cegan"]
-size = Vector2(34.5, 11.75)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_d13ii"]
-size = Vector2(11.25, 11.4375)
+size = Vector2(30.5, 9.75)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_82xsv"]
-size = Vector2(16.5, 378.5625)
+size = Vector2(14, 323)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_getpj"]
-size = Vector2(166.75, 29.25)
+size = Vector2(165, 29.25)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ryguw"]
-size = Vector2(12, 221.25)
+size = Vector2(10, 218)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s2e1h"]
+size = Vector2(380, 42)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_efaw3"]
+size = Vector2(45, 44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6y7p4"]
+size = Vector2(489, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fxlbd"]
+size = Vector2(545, 34)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6uxwa"]
 size = Vector2(13, 48)
@@ -195,6 +204,7 @@ theme_override_styles/background = SubResource("StyleBoxFlat_d13ii")
 value = 100.0
 
 [node name="GameOverLabel" type="Label" parent="HUD" unique_id=2009974303]
+visible = false
 offset_left = 507.0
 offset_top = 335.0
 offset_right = 878.0
@@ -274,6 +284,7 @@ text = "CRATES: 0/8
 "
 
 [node name="ReturnMessage" type="Label" parent="HUD" unique_id=129407863]
+visible = false
 offset_left = 376.0
 offset_top = 358.0
 offset_right = 976.0
@@ -285,6 +296,7 @@ vertical_alignment = 1
 
 [node name="LevelCompleteLabel" type="Label" parent="HUD" unique_id=296793013]
 process_mode = 2
+visible = false
 offset_left = 569.0
 offset_top = 382.0
 offset_right = 875.0
@@ -293,7 +305,16 @@ theme_override_font_sizes/font_size = 33
 text = "LEVEL COMPLETED!"
 
 [node name="PickupItem" parent="." unique_id=1320499463 instance=ExtResource("9_4c57u")]
-position = Vector2(239, 795)
+position = Vector2(233, 794)
+scale = Vector2(0.8, 0.8)
+
+[node name="PickupItem10" parent="." unique_id=332079547 instance=ExtResource("9_4c57u")]
+position = Vector2(661, 546)
+scale = Vector2(0.8, 0.8)
+
+[node name="PickupItem9" parent="." unique_id=381310381 instance=ExtResource("9_4c57u")]
+position = Vector2(401, 400)
+scale = Vector2(0.8, 0.8)
 
 [node name="PurpleWalls" type="StaticBody2D" parent="." unique_id=81874777]
 
@@ -306,19 +327,19 @@ position = Vector2(1079, 338.625)
 shape = SubResource("RectangleShape2D_kek77")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="PurpleWalls" unique_id=322110778]
-position = Vector2(390.5, 821.5)
+position = Vector2(390.5, 822.5)
 shape = SubResource("RectangleShape2D_4c57u")
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="PurpleWalls" unique_id=1012683122]
-position = Vector2(53.25, 608.75)
+position = Vector2(52.75, 608.75)
 shape = SubResource("RectangleShape2D_efxa6")
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="PurpleWalls" unique_id=366367032]
-position = Vector2(640.625, 274.375)
+position = Vector2(638.625, 272.875)
 shape = SubResource("RectangleShape2D_dg77c")
 
 [node name="CollisionShape2D8" type="CollisionShape2D" parent="PurpleWalls" unique_id=778680006]
-position = Vector2(505.3125, 427.875)
+position = Vector2(506.32813, 427.875)
 shape = SubResource("RectangleShape2D_ycdy4")
 
 [node name="CollisionShape2D14" type="CollisionShape2D" parent="PurpleWalls" unique_id=698054667]
@@ -326,54 +347,63 @@ position = Vector2(520.1719, 123.0625)
 shape = SubResource("RectangleShape2D_w48qg")
 
 [node name="CollisionShape2D9" type="CollisionShape2D" parent="PurpleWalls" unique_id=80313830]
-position = Vector2(775.5, 314.4375)
+position = Vector2(775.5, 308.4375)
 shape = SubResource("RectangleShape2D_vivmo")
 
 [node name="CollisionShape2D11" type="CollisionShape2D" parent="PurpleWalls" unique_id=1790397049]
-position = Vector2(693, 502.5)
+position = Vector2(695, 502.5)
 shape = SubResource("RectangleShape2D_2cqfq")
 
 [node name="CollisionShape2D12" type="CollisionShape2D" parent="PurpleWalls" unique_id=1495721742]
-position = Vector2(678.5, 596.25)
+position = Vector2(678.5, 597.5)
 shape = SubResource("RectangleShape2D_yaehf")
 
 [node name="CollisionShape2D15" type="CollisionShape2D" parent="PurpleWalls" unique_id=645246777]
-position = Vector2(927.75, 682.625)
+position = Vector2(927.75, 681)
 shape = SubResource("RectangleShape2D_074og")
 
 [node name="CollisionShape2D13" type="CollisionShape2D" parent="PurpleWalls" unique_id=913704098]
-position = Vector2(526.75, 599.125)
+position = Vector2(524.75, 598.125)
 shape = SubResource("RectangleShape2D_cegan")
 
-[node name="CollisionShape2D16" type="CollisionShape2D" parent="PurpleWalls" unique_id=720599425]
-position = Vector2(632, 586.71875)
-shape = SubResource("RectangleShape2D_d13ii")
-
-[node name="CollisionShape2D17" type="CollisionShape2D" parent="PurpleWalls" unique_id=720807330]
-position = Vector2(632, 511)
-shape = SubResource("RectangleShape2D_d13ii")
-
 [node name="CollisionShape2D10" type="CollisionShape2D" parent="PurpleWalls" unique_id=654928414]
-position = Vector2(773.75, 633.71875)
+position = Vector2(775, 661.5)
 shape = SubResource("RectangleShape2D_82xsv")
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="PurpleWalls" unique_id=598842691]
-position = Vector2(227.625, 610.375)
+position = Vector2(228.5, 610.375)
 shape = SubResource("RectangleShape2D_getpj")
 
 [node name="CollisionShape2D6" type="CollisionShape2D" parent="PurpleWalls" unique_id=61442552]
-position = Vector2(312, 704.375)
+position = Vector2(311, 706)
 shape = SubResource("RectangleShape2D_ryguw")
+
+[node name="CollisionShape2D16" type="CollisionShape2D" parent="PurpleWalls" unique_id=144549149]
+position = Vector2(307, 273)
+shape = SubResource("RectangleShape2D_s2e1h")
+
+[node name="CollisionShape2D17" type="CollisionShape2D" parent="PurpleWalls" unique_id=319954482]
+position = Vector2(37.5, 271)
+shape = SubResource("RectangleShape2D_efaw3")
+
+[node name="CollisionShape2D18" type="CollisionShape2D" parent="PurpleWalls" unique_id=1661363693]
+position = Vector2(263.5, 31)
+shape = SubResource("RectangleShape2D_6y7p4")
+
+[node name="CollisionShape2D19" type="CollisionShape2D" parent="PurpleWalls" unique_id=1993427782]
+position = Vector2(797.5, 35)
+shape = SubResource("RectangleShape2D_fxlbd")
 
 [node name="PickupItem2" parent="." unique_id=1863591271 instance=ExtResource("10_efxa6")]
 position = Vector2(162, 570)
+scale = Vector2(0.8, 0.8)
 
 [node name="PickupItem3" parent="." unique_id=677803336 instance=ExtResource("12_yaehf")]
 position = Vector2(475, 158)
 icon = ExtResource("11_vivmo")
 
 [node name="PickupItem4" parent="." unique_id=166329559 instance=ExtResource("12_yaehf")]
-position = Vector2(665, 169)
+position = Vector2(593, 214)
 icon = ExtResource("11_vivmo")
 
 [node name="PickupItem5" parent="." unique_id=539577374 instance=ExtResource("12_yaehf")]
@@ -381,14 +411,17 @@ position = Vector2(1041, 108)
 icon = ExtResource("11_vivmo")
 
 [node name="PickupItem6" parent="." unique_id=1863507171 instance=ExtResource("14_cegan")]
-position = Vector2(443, 341)
+position = Vector2(417, 333)
+scale = Vector2(0.7, 0.7)
 icon = ExtResource("13_yaehf")
 
 [node name="PickupItem7" parent="." unique_id=753239093 instance=ExtResource("16_82xsv")]
 position = Vector2(734, 571)
+scale = Vector2(0.7, 0.7)
 
 [node name="PickupItem8" parent="." unique_id=924139506 instance=ExtResource("18_cegan")]
-position = Vector2(726, 369)
+position = Vector2(615, 456)
+scale = Vector2(0.8, 0.8)
 heal_amount = 10.0
 icon = ExtResource("12_2cqfq")
 
@@ -397,26 +430,36 @@ color = Color(0.26031345, 0.26059115, 0.38944, 1)
 
 [node name="Enemy" parent="." unique_id=517666332 instance=ExtResource("20_82xsv")]
 position = Vector2(465, 752)
+scale = Vector2(1.1, 1.1)
 damage = 15.0
 
 [node name="Enemy2" parent="." unique_id=755675796 instance=ExtResource("21_getpj")]
 position = Vector2(894, 291)
+scale = Vector2(1.1, 1.1)
+chase_speed = 75.0
+detect_range = 200.0
+lose_range = 300.0
+chase_on_sight = true
 damage = 15.0
 
 [node name="Enemy3" parent="." unique_id=1528322082 instance=ExtResource("22_d13ii")]
 position = Vector2(584, 689)
+scale = Vector2(0.7, 0.7)
 damage = 5.0
 
 [node name="Enemy5" parent="." unique_id=234568029 instance=ExtResource("20_82xsv")]
 position = Vector2(1033, 639)
+scale = Vector2(1.1, 1.1)
 damage = 15.0
 
 [node name="Enemy6" parent="." unique_id=1968530141 instance=ExtResource("23_1u8w0")]
 position = Vector2(929, 540)
+scale = Vector2(0.5, 0.5)
 damage = 10.0
 
 [node name="Enemy7" parent="." unique_id=979203791 instance=ExtResource("22_d13ii")]
 position = Vector2(335, 537)
+scale = Vector2(0.9, 0.9)
 damage = 5.0
 
 [node name="Enemy8" parent="." unique_id=692006506 instance=ExtResource("22_d13ii")]
@@ -472,3 +515,8 @@ shape = SubResource("RectangleShape2D_6uxwa")
 
 [node name="Enemy9" parent="." unique_id=239574037 instance=ExtResource("21_getpj")]
 position = Vector2(665, 117)
+scale = Vector2(1.1, 1.1)
+chase_speed = 75.0
+detect_range = 200.0
+lose_range = 300.0
+chase_on_sight = true

@@ -32,5 +32,6 @@ func _on_body_entered(body):
 			damage,
 			direction * knockback_force / 180.0
 		)
+	# Stops the harpoon when it hits an object
 
-		queue_free()
+	queue_free()
