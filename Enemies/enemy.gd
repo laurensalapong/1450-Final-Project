@@ -9,15 +9,15 @@ extends CharacterBody2D
 @export var chase_on_sight: bool = false
 @export var personal_radius_range: float = 35.0
 
-# All animals become aggressive when attacked
+#all animals become aggressive when attacked
 var provoked: bool = false
 
 @export var damage: float = 20.0
 
-# Enemy health
+#enemy health
 @export var max_health: float = 100.0
 
-# Floating animation
+#floating animation
 @export var bob_amount: float = 3.0
 @export var bob_speed: float = 3.0
 @export var move_bob_amount: float = 4.5
@@ -36,15 +36,15 @@ var current_bob_amount = 3.0
 var current_bob_speed = 3.0
 var sprite_start_y = 0.0
 
-# Health
+#health
 var health: float = 100.0
 var health_bar: ProgressBar
 
-# Knockback
+#knockback
 var knockback_velocity = Vector2.ZERO
 var knockback_friction = 500.0
 
-# Damage animation
+#damage animation
 var damage_tween: Tween
 
 
@@ -62,29 +62,29 @@ func _ready():
 
 	player = get_tree().get_first_node_in_group("player")
 
-	# Initialize health
+	#initialize health
 	health = max_health
 
 
-	# Create health bar
+	#create health bar
 	health_bar = ProgressBar.new()
 	health_bar.min_value = 0
 	health_bar.max_value = max_health
 	health_bar.value = health
 	health_bar.show_percentage = false
 
-	# Make the bar bigger
+	#make the bar bigger
 	health_bar.custom_minimum_size = Vector2(55, 8)
 	health_bar.size = Vector2(55, 8)
 	health_bar.position = Vector2(-27.5, -30)
 
-	# Bright red fill
+	#bright red fill
 	var fill_style = StyleBoxFlat.new()
 	fill_style.bg_color = Color("811515ff")
 	fill_style.set_corner_radius_all(2)
 	health_bar.add_theme_stylebox_override("fill", fill_style)
 
-	# Dark background
+	#dark background
 	var background_style = StyleBoxFlat.new()
 	background_style.bg_color = Color("#2B1115")
 	background_style.border_color = Color("#8B4545")
@@ -92,7 +92,7 @@ func _ready():
 	background_style.set_corner_radius_all(2)
 	health_bar.add_theme_stylebox_override("background", background_style)
 
-	# Keep the bar bright regardless of scene lighting
+	#keep the bar bright regardless of scene lighting
 	var bar_material = CanvasItemMaterial.new()
 	bar_material.light_mode = CanvasItemMaterial.LIGHT_MODE_UNSHADED
 	health_bar.material = bar_material
@@ -126,12 +126,12 @@ func _physics_process(delta):
 
 	var desired_velocity = Vector2.ZERO
 
-	# Chase player
+	#chase player
 	if chasing:
 		var dir = (player.global_position - global_position).normalized()
 		desired_velocity = dir * chase_speed
 
-	# Wander around
+	#wander around
 	else:
 		wander_timer -= delta
 
@@ -140,7 +140,7 @@ func _physics_process(delta):
 
 		desired_velocity = wander_dir * wander_speed
 
-	# Apply knockback
+	#apply knockback
 	velocity = desired_velocity + knockback_velocity
 
 	knockback_velocity = knockback_velocity.move_toward(
@@ -148,11 +148,11 @@ func _physics_process(delta):
 		knockback_friction * delta
 	)
 
-	# Face movement direction
+	#face movement direction
 	if velocity.x != 0:
 		sprite.flip_h = velocity.x < 0
 
-	# Floating animation
+	#floating animation
 	var moving = velocity.length() > 1.0
 
 	var target_amount = move_bob_amount if moving else bob_amount
@@ -176,26 +176,26 @@ func _physics_process(delta):
 
 	move_and_slide()
 
-	# Contact damage
+	#contact damage
 	for body in hit_area.get_overlapping_bodies():
 		if body.is_in_group("player"):
 			body.take_damage(damage)
 
 
-# Enemy takes damage
+#enemy takes damage
 func take_damage(amount: float, knockback_direction: Vector2):
 	if health <= 0:
 		return
-		# animals become aggresive after attacked
+		#animals become aggresive after attacked
 	provoked = true
 	chasing = true
 	health -= amount
 	health = max(health, 0)
 
-	# Update health bar
+	#update health bar
 	health_bar.value = health
 
-	# Flash red
+	#flash red
 	if damage_tween and damage_tween.is_running():
 		damage_tween.kill()
 
@@ -209,20 +209,20 @@ func take_damage(amount: float, knockback_direction: Vector2):
 		0.25
 	)
 
-	# Knockback
+	#knockback
 	knockback_velocity += knockback_direction * 180.0
 
-	# Death
+	#death
 	if health <= 0:
 		die()
 
 
-# Enemy dies
+#enemy dies
 func die():
 	queue_free()
 
 
-# Choose wandering direction
+#choose wandering direction
 func pick_new_wander():
 	wander_timer = randf_range(1.0, 3.0)
 
