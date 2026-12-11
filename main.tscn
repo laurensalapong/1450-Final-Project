@@ -426,7 +426,7 @@ heal_amount = 10.0
 icon = ExtResource("12_2cqfq")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=568771746]
-color = Color(0.26031345, 0.26059115, 0.38944, 1)
+color = Color(0.423961, 0.42519492, 0.5986225, 1)
 
 [node name="Enemy" parent="." unique_id=517666332 instance=ExtResource("20_82xsv")]
 position = Vector2(465, 752)
@@ -439,12 +439,14 @@ scale = Vector2(1.1, 1.1)
 chase_speed = 75.0
 detect_range = 200.0
 lose_range = 300.0
+max_health = 120.0
 damage = 15.0
 
 [node name="Enemy3" parent="." unique_id=1528322082 instance=ExtResource("22_d13ii")]
 position = Vector2(584, 689)
 scale = Vector2(0.7, 0.7)
-damage = 5.0
+damage = 10.0
+max_health = 55.0
 
 [node name="Enemy5" parent="." unique_id=234568029 instance=ExtResource("20_82xsv")]
 position = Vector2(1033, 639)
@@ -454,16 +456,19 @@ damage = 15.0
 [node name="Enemy6" parent="." unique_id=1968530141 instance=ExtResource("23_1u8w0")]
 position = Vector2(929, 540)
 scale = Vector2(0.5, 0.5)
-damage = 10.0
+damage = 8.0
+max_health = 45.0
 
 [node name="Enemy7" parent="." unique_id=979203791 instance=ExtResource("22_d13ii")]
 position = Vector2(335, 537)
 scale = Vector2(0.9, 0.9)
-damage = 5.0
+damage = 10.0
+max_health = 55.0
 
 [node name="Enemy8" parent="." unique_id=692006506 instance=ExtResource("22_d13ii")]
 position = Vector2(277, 369)
-damage = 5.0
+damage = 10.0
+max_health = 55.0
 
 [node name="CratePickup" parent="." unique_id=1411431691 instance=ExtResource("22_ryguw")]
 position = Vector2(38, 328)
