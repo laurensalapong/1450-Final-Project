@@ -18,7 +18,7 @@ func _physics_process(delta):
 	# Move the harpoon forward
 	global_position += direction * speed * delta
 
-	# Track how long the projectile has existed
+	#track how long the projectile has existed
 	life_timer += delta
 
 	if life_timer >= lifetime:
@@ -26,12 +26,11 @@ func _physics_process(delta):
 
 
 func _on_body_entered(body):
-	# Damage an enemy if hit
+	#damage an enemy if hit
 	if body.is_in_group("enemies"):
 		body.take_damage(
 			damage,
 			direction * knockback_force / 180.0
 		)
-	# Stops the harpoon when it hits an object
 
 	queue_free()

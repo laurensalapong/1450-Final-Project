@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://baw15jf4wvll2" path="res://Assets/Characters/frame_2_delay-0.2s.png" id="3_272bh"]
 [ext_resource type="Texture2D" uid="uid://cohm2gjvrlnld" path="res://Assets/Characters/frame_3_delay-0.2s.png" id="4_5vw27"]
 [ext_resource type="Texture2D" uid="uid://bcmehq1fpyapp" path="res://Assets/Characters/frame_4_delay-0.2s.png" id="5_kek77"]
-[ext_resource type="PackedScene" uid="uid://bflq3hop20ax8" path="res://Bubble.tscn" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://bflq3hop20ax8" path="res://bubble.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://c8gouc1hjgf0d" path="res://pickup_item.tscn" id="9_4c57u"]
 [ext_resource type="PackedScene" uid="uid://bhr4jma2jtd3v" path="res://harpoon_pickup.tscn" id="10_efxa6"]
 [ext_resource type="Texture2D" uid="uid://4arpl461uhny" path="res://Assets/Items/image004.png" id="11_vivmo"]
@@ -440,6 +440,7 @@ chase_speed = 75.0
 detect_range = 200.0
 lose_range = 300.0
 max_health = 120.0
+damage = 15.0
 
 [node name="Enemy3" parent="." unique_id=1528322082 instance=ExtResource("22_d13ii")]
 position = Vector2(584, 689)
