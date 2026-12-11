@@ -31,11 +31,11 @@ var max_health = 100.0
 # Oxygen
 var oxygen = 100.0
 var max_oxygen = 100.0
-var oxygen_drain_rate = 2.0
+var oxygen_drain_rate = 0.75
 var oxygen_damage_rate = 10.0
 
 # Invincibility
-var invulnerability_duration = 1.0
+var invulnerability_duration = 1.5
 var invulnerability_timer = 0.0
 
 # Inventory
